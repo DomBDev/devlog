@@ -1,0 +1,12 @@
+{
+  "name": "devlog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Markdown content source for the devlog on domb.dev.",
+  "scripts": {
+    "build": "node scripts/build-manifest.js"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3"
+  }
+}
