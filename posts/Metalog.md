@@ -3,7 +3,7 @@ title: Metalog
 date: 2026-05-23
 summary: Devlog as an escape from imposter syndrome.
 tags: [meta, actions, git, devlog]
-slug: metalog
+slug: Metalog
 ---
 
 ## Backstory
